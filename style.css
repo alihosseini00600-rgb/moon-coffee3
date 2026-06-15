@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background: #f5f9ff;
+    margin: 0;
+    padding: 15px;
+    text-align: center;
+}
+
+/* عنوان */
+h1 {
+    color: #1e88e5;
+    margin-bottom: 10px;
+}
+
+/* 🔥 مهم‌ترین بخش: خطی کردن کارت‌ها */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* کارت‌ها */
+.card {
+    width: 180px;   /* کوچیک شد */
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(30,136,229,0.15);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+/* عکس */
+.card img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+}
+
+/* متن */
+.card h3 {
+    font-size: 14px;
+    margin: 8px 0 2px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #555;
+    margin: 0 0 8px;
+}
+
+/* دکمه‌ها */
+button {
+    background: #1e88e5;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    margin: 3px;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* سبد خرید */
+#cartBox {
+    margin-top: 20px;
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    max-width: 900px;
+    margin: auto;
+}
+.card {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.6s ease forwards;
+}
+@keyframes fadeUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.menu .card:nth-child(1) { animation-delay: 0.1s; }
+.menu .card:nth-child(2) { animation-delay: 0.2s; }
+.menu .card:nth-child(3) { animation-delay: 0.3s; }
+.menu .card:nth-child(4) { animation-delay: 0.4s; }
+.menu .card:nth-child(5) { animation-delay: 0.5s; }
+.menu .card:nth-child(6) { animation-delay: 0.6s; }
+.menu .card:nth-child(7) { animation-delay: 0.7s; }
+.menu .card:nth-child(8) { animation-delay: 0.8s; }
+.card {
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 30px rgba(30, 136, 229, 0.35);
+}
+@keyframes slideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes slideRight {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+.menu .card:nth-child(odd) {
+    animation: slideLeft 0.6s ease forwards;
+}
+
+.menu .card:nth-child(even) {
+    animation: slideRight 0.6s ease forwards;
+}
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Loading Moon Coffee...</p>
+</div>
+#loader {
+    position: fixed;
+    inset: 0;
+    background: #f5f9ff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #cfe6ff;
+    border-top: 4px solid #1e88e5;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-bottom: 10px;
+}
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}

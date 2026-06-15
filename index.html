@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moon Coffee</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>🌙 Moon Coffee</h1>
+<p>Premium Coffee & Desserts</p>
+
+<div class="menu">
+
+<div class="card">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600">
+
+    <h3>☕ اسپرسو</h3>
+    <p>90 هزار تومان</p>
+
+    <button onclick="removeItem('اسپرسو')">-</button>
+
+    <span id="count-اسپرسو">0</span>
+
+    <button onclick="addItem('اسپرسو',90)">+</button>
+</div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600">
+        <h3>🥛 لاته</h3>
+        <p>120 هزار تومان</p>
+        <button onclick="addItem('لاته',120)">+</button>
+
+        <span id="count-لاته">0</span>
+
+        <button onclick="removeItem('لاته')">-</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600">
+        <h3>🧊 آیس لاته</h3>
+        <p>130 هزار تومان</p>
+        <button onclick="removeItem('آیس لاته')">-</button>
+
+<span id="count-آیس لاته">0</span>
+
+<button onclick="addItem('آیس لاته',130)">+</button>
+       
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=600">
+        <h3>🍃 موهیتو</h3>
+        <p>150 هزار تومان</p>
+        <button onclick="addItem('موهیتو',150)">+</button>
+
+        <span id="count-موهیتو">0</span>
+
+        <button onclick="removeItem('موهیتو')">-</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1512568400610-62da28bc8a13?w=600">
+        <h3>🍫 موکا</h3>
+        <p>180 هزار تومان</p>
+        <button onclick="addItem('موکا',180)">+</button>
+
+        <span id="count-موکا">0</span>
+
+        <button onclick="removeItem('موکا')">-</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?w=600">
+        <h3>🍵 ماچا</h3>
+        <p>260 هزار تومان</p>
+        <button onclick="removeItem('ماچا')">-</button>
+
+<span id="count-ماچا">0</span>
+
+<button onclick="addItem('ماچا',260)">+</button>
+
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542990253-a781e04c0082?w=600">
+        <h3>🍫 هات چاکلت</h3>
+        <p>150 هزار تومان</p>
+        <button onclick="removeItem('هات چاکلت')">-</button>
+
+<span id="count-هات چاکلت">0</span>
+
+<button onclick="addItem('هات چاکلت',150)">+</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?w=600">
+        <h3>☕ قهوه ترک</h3>
+        <p>100 هزار تومان</p>
+       <button onclick="removeItem('قهوه ترک')">-</button>
+
+<span id="count-قهوه ترک">0</span>
+
+<button onclick="addItem('قهوه ترک',100)">+</button>
+    </div>
+
+</div>
+
+<h2>🛒 سبد خرید</h2>
+
+<div id="cartBox"></div>
+
+<button onclick="submitOrder()">ثبت سفارش</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
